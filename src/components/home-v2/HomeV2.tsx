@@ -17,7 +17,7 @@ export default function HomeV2() {
         <AboutV2 />
       </main>
       <footer className="border-t border-slate-200 py-8 text-center text-[13px] text-slate-500">
-        刘燚 · AI Application Developer Portfolio · 3534543791@qq.com
+        刘燚 · AI应用开发工程师 · 3534543791@qq.com
       </footer>
     </div>
   )

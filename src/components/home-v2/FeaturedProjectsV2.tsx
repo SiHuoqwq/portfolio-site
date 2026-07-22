@@ -6,7 +6,7 @@ export default function FeaturedProjectsV2() {
   return (
     <HomeSection
       id="projects"
-      eyebrow="Featured Projects"
+      eyebrow="精选项目"
       title="两个真正做出来的 AI 应用"
       intro="这里优先展示真实产品截图和工程决策，而不是把项目压缩成普通卡片。"
       className="pt-12"

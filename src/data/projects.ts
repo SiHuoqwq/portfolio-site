@@ -3,7 +3,7 @@ import type { ProjectCardData, CaseStudyData } from '../types'
 export const projectCards: ProjectCardData[] = [
   {
     slug: 'ai-data-analyst',
-    name: 'AI Data Analyst',
+    name: '智析 AI Data Analyst',
     tagline: '基于 LLM Agent 的智能数据分析平台，用自然语言驱动数据分析。',
     goal: '让非技术用户通过自然语言完成数据探索、统计分析和图表生成，降低数据分析门槛。',
     capabilities: [
@@ -24,7 +24,7 @@ export const projectCards: ProjectCardData[] = [
   },
   {
     slug: 'rag-notebook',
-    name: 'RAG Notebook',
+    name: 'KnowledgeFlow AI',
     tagline: '基于 RAG 的智能笔记助手，上传文档后进行语义检索与智能问答。',
     goal: '解决大量文档中的语义搜索问题——让"意思相近但用词不同"的内容也能被精准检索到。',
     capabilities: [
@@ -47,7 +47,7 @@ export const projectCards: ProjectCardData[] = [
 export const caseStudies: CaseStudyData[] = [
   {
     slug: 'ai-data-analyst',
-    name: 'AI Data Analyst',
+    name: '智析 AI Data Analyst',
     subtitle: 'LLM Agent 驱动的智能数据分析平台',
     techTags: [
       { label: 'LangGraph', variant: 'agent' },
@@ -122,7 +122,7 @@ export const caseStudies: CaseStudyData[] = [
   },
   {
     slug: 'rag-notebook',
-    name: 'RAG Notebook',
+    name: 'KnowledgeFlow AI',
     subtitle: '基于 RAG 的智能笔记助手',
     techTags: [
       { label: 'RAG', variant: 'rag' },

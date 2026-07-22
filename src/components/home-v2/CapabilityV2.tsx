@@ -6,7 +6,7 @@ export default function CapabilityV2() {
   return (
     <HomeSection
       id="capability"
-      eyebrow="Capability"
+      eyebrow="核心能力"
       title="我能解决什么问题"
       intro="能力不以技能标签呈现，而是以 AI 应用开发中真实需要解决的问题呈现。"
     >

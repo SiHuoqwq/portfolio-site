@@ -6,7 +6,7 @@ export default function EngineeringEvidenceV2() {
   return (
     <HomeSection
       id="engineering"
-      eyebrow="Engineering Evidence"
+      eyebrow="工程实践"
       title="工程能力不是口号"
       intro="这些是两个项目中实际落地过的工程选择，用来证明我能把 AI 功能做成可维护的应用。"
     >

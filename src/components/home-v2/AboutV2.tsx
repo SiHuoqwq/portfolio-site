@@ -2,7 +2,7 @@ import HomeSection from './HomeSection'
 
 export default function AboutV2() {
   return (
-    <HomeSection id="about" eyebrow="About" title="面向 AI 应用开发岗位求职">
+    <HomeSection id="about" eyebrow="关于我" title="面向 AI 应用开发岗位求职">
       <div className="grid gap-4 md:grid-cols-5">
         {[
           ['学校', '华东交通大学'],

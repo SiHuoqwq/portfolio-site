@@ -36,39 +36,39 @@ export default function ArchitectureDiagram({ type, size = 'md' }: Props) {
     <div className={`${pad} rounded-xl bg-gray-50 border border-gray-200`}>
       {type === 'agent' && (
         <div className={`flex flex-col items-center ${gap}`}>
-          <Node label="User Input" sub="自然语言" size={s} />
+          <Node label="用户输入" sub="自然语言" size={s} />
           <ArrowDown size={s} />
           <Node label="LangGraph Agent" sub="状态管理 · 路由决策" size={s} />
           <ArrowDown size={s} />
           <div className="flex flex-wrap justify-center gap-2">
             <Node label="统计" size={s} /><Node label="聚合" size={s} /><Node label="分析" size={s} /><Node label="可视化" size={s} />
           </div>
-          <span className={`text-text-muted ${isXs ? 'text-[10px]' : 'text-[11px]'}`}>14 Analysis Tools</span>
+          <span className={`text-text-muted ${isXs ? 'text-[10px]' : 'text-[11px]'}`}>14 个分析工具</span>
           <ArrowDown size={s} />
-          <Node label="SSE Streaming" sub="实时推送到前端" size={s} />
+          <Node label="SSE 流式推送" sub="实时推送到前端" size={s} />
         </div>
       )}
 
       {type === 'rag' && (
         <div className={`flex flex-col items-center ${gap}`}>
           <div className="flex items-center flex-wrap justify-center gap-1">
-            <Node label="Document" size={s} />
+            <Node label="文档" size={s} />
             <ArrowRight size={s} />
             <Node label="Chunk" size={s} />
             <ArrowRight size={s} />
             <Node label="Embed" sub="BGE" size={s} />
             <ArrowRight size={s} />
-            <Node label="Store" sub="ChromaDB" size={s} />
+            <Node label="存储" sub="ChromaDB" size={s} />
           </div>
           <ArrowDown size={s} />
           <div className="flex items-center flex-wrap justify-center gap-1">
-            <Node label="Question" size={s} />
+            <Node label="提问" size={s} />
             <ArrowRight size={s} />
             <Node label="Retrieve" sub="Semantic + BM25" size={s} />
             <ArrowRight size={s} />
             <Node label="Generate" sub="LLM" size={s} />
             <ArrowRight size={s} />
-            <Node label="Answer" size={s} />
+            <Node label="回答" size={s} />
           </div>
         </div>
       )}
@@ -81,7 +81,7 @@ export default function ArchitectureDiagram({ type, size = 'md' }: Props) {
           <ArrowDown size={s} />
           <div className={`flex items-center ${gap} flex-wrap justify-center`}>
             <Node label="Agent / RAG" sub="LangGraph · LangChain" size={s} />
-            <span className={`text-text-muted ${isXs ? 'text-[10px]' : 'text-[11px]'}`}>AI Logic</span>
+            <span className={`text-text-muted ${isXs ? 'text-[10px]' : 'text-[11px]'}`}>AI 逻辑层</span>
           </div>
           <ArrowDown size={s} />
           <div className="flex flex-wrap justify-center gap-2">
