@@ -2,8 +2,10 @@ export interface ProjectCardData {
   slug: string
   name: string
   tagline: string
+  goal: string
+  capabilities: string[]
   techTags: { label: string; variant?: 'default' | 'agent' | 'rag' | 'fullstack' }[]
-  highlights: string[]
+  engineeringValue: string
   architectureType: 'agent' | 'rag'
 }
 

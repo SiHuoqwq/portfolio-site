@@ -9,9 +9,9 @@ export default function CaseStudyPage() {
 
   if (!data) {
     return (
-      <div style={{ background: '#0a0e17', minHeight: '100vh' }} className="flex items-center justify-center">
+      <div style={{ background: '#FFFFFF', minHeight: '100vh' }} className="flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-[24px] font-semibold text-text-primary mb-3">项目未找到</h1>
+          <h1 className="text-[24px] font-semibold text-gray-900 mb-3">项目未找到</h1>
           <p className="text-text-secondary text-sm mb-6">找不到 slug 为 "{slug}" 的项目</p>
           <Link
             to="/#projects"
@@ -28,8 +28,8 @@ export default function CaseStudyPage() {
   }
 
   return (
-    <div style={{ background: '#0a0e17', minHeight: '100vh' }}>
-      <div className="max-w-[1120px] mx-auto px-6 pb-[120px]">
+    <div style={{ background: '#FFFFFF', minHeight: '100vh' }}>
+      <div className="max-w-7xl mx-auto px-8 pb-[120px]">
         <CaseStudyHero
           name={data.name}
           subtitle={data.subtitle}
@@ -43,7 +43,7 @@ export default function CaseStudyPage() {
         </div>
 
         {data.githubUrl && (
-          <div className="mt-[80px] pt-8 border-t border-bg-border">
+          <div className="mt-[80px] pt-8 border-t border-gray-200 text-center">
             <a
               href={data.githubUrl}
               target="_blank"
