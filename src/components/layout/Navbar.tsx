@@ -3,10 +3,10 @@ import { Link, useLocation } from 'react-router-dom'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
 
 const NAV_ITEMS = [
-  { id: 'projects', label: 'Projects' },
-  { id: 'engineering', label: 'Engineering' },
-  { id: 'about', label: 'About' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'projects', label: '项目' },
+  { id: 'engineering', label: '工程' },
+  { id: 'about', label: '关于' },
+  { id: 'contact', label: '联系' },
 ]
 
 export default function Navbar() {
@@ -26,10 +26,10 @@ export default function Navbar() {
   return (
     <nav
       className="fixed top-0 left-0 right-0 z-50 h-14 flex items-center px-6 md:px-8"
-      style={{ background: 'rgba(10, 14, 23, 0.85)', backdropFilter: 'blur(12px)' }}
+      style={{ background: 'rgba(255, 255, 255, 0.85)', backdropFilter: 'blur(12px)' }}
     >
       <Link to="/" className="text-[15px] font-semibold tracking-tight text-text-primary hover:text-accent transition-colors">
-        Portfolio
+        刘燚
       </Link>
 
       <div className="flex-1" />

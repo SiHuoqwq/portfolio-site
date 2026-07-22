@@ -38,29 +38,33 @@ const iconMap: Record<string, () => ReactElement> = {
 
 export default function ContactSection() {
   return (
-    <section id="contact">
-      <SectionHeading title="联系" />
+    <section id="contact" className="w-full">
+      <div className="max-w-[1120px] mx-auto px-6 py-16">
+        <div className="max-w-[640px] mx-auto">
+          <SectionHeading title="联系" />
 
-      <p className="mt-4 text-[15px] text-text-secondary">
-        了解更多项目细节，或者单纯聊聊技术和方向？
-      </p>
+          <p className="mt-4 text-[15px] text-text-secondary">
+            了解更多项目细节，或者单纯聊聊技术和方向？
+          </p>
 
-      <div className="mt-8 flex gap-10">
-        {contactLinks.map((link) => {
-          const Icon = iconMap[link.icon]
-          return (
-            <a
-              key={link.label}
-              href={link.url}
-              target={link.icon !== 'mail' ? '_blank' : undefined}
-              rel={link.icon !== 'mail' ? 'noopener noreferrer' : undefined}
-              className="flex items-center gap-2 text-[14px] font-medium text-accent hover:text-text-primary transition-colors"
-            >
-              {Icon && <Icon />}
-              {link.label}
-            </a>
-          )
-        })}
+          <div className="mt-8 flex justify-center gap-10">
+            {contactLinks.map((link) => {
+              const Icon = iconMap[link.icon]
+              return (
+                <a
+                  key={link.label}
+                  href={link.url}
+                  target={link.icon !== 'mail' ? '_blank' : undefined}
+                  rel={link.icon !== 'mail' ? 'noopener noreferrer' : undefined}
+                  className="flex items-center gap-2 text-[14px] font-medium text-accent hover:text-text-primary transition-colors"
+                >
+                  {Icon && <Icon />}
+                  {link.label}
+                </a>
+              )
+            })}
+          </div>
+        </div>
       </div>
     </section>
   )

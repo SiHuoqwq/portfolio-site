@@ -11,13 +11,13 @@ import FadeInSection from './components/shared/FadeInSection'
 
 function HomePage() {
   return (
-    <div style={{ background: '#0a0e17' }}>
+    <div style={{ background: '#FFFFFF' }}>
       <Navbar />
-      <main className="max-w-[1120px] mx-auto px-6">
+      <main>
         <FadeInSection>
           <HeroSection />
         </FadeInSection>
-        <div className="space-y-[120px] pb-[120px]">
+        <div className="space-y-[64px] pb-[96px]">
           <FadeInSection><ProjectsSection /></FadeInSection>
           <FadeInSection><EngineeringSection /></FadeInSection>
           <FadeInSection><AboutSection /></FadeInSection>

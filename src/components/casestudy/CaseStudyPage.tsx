@@ -9,7 +9,7 @@ export default function CaseStudyPage() {
 
   if (!data) {
     return (
-      <div style={{ background: '#0a0e17', minHeight: '100vh' }} className="flex items-center justify-center">
+      <div style={{ background: '#FFFFFF', minHeight: '100vh' }} className="flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-[24px] font-semibold text-text-primary mb-3">项目未找到</h1>
           <p className="text-text-secondary text-sm mb-6">找不到 slug 为 "{slug}" 的项目</p>
@@ -28,8 +28,8 @@ export default function CaseStudyPage() {
   }
 
   return (
-    <div style={{ background: '#0a0e17', minHeight: '100vh' }}>
-      <div className="max-w-[1120px] mx-auto px-6 pb-[120px]">
+    <div style={{ background: '#FFFFFF', minHeight: '100vh' }}>
+      <div className="max-w-[900px] mx-auto px-6 pb-[120px]">
         <CaseStudyHero
           name={data.name}
           subtitle={data.subtitle}
