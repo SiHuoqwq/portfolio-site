@@ -4,7 +4,13 @@ export const projectCards: ProjectCardData[] = [
   {
     slug: 'ai-data-analyst',
     name: 'AI Data Analyst',
-    tagline: '基于 LLM Agent 的智能数据分析平台。用户通过自然语言完成数据探索、统计分析和图表生成。',
+    tagline: '基于 LLM Agent 的智能数据分析平台，用自然语言驱动数据分析。',
+    goal: '让非技术用户通过自然语言完成数据探索、统计分析和图表生成，降低数据分析门槛。',
+    capabilities: [
+      'Agent 自动编排 — 14 个分析工具，Agent 根据用户意图自主选择和调用',
+      '流式实时反馈 — SSE 推送，工具调用过程和执行结果对用户透明可见',
+      '可视化引擎 — matplotlib + seaborn 图表生成，SimHei 中文字体无乱码',
+    ],
     techTags: [
       { label: 'LangGraph', variant: 'agent' },
       { label: 'Agent', variant: 'agent' },
@@ -13,17 +19,19 @@ export const projectCards: ProjectCardData[] = [
       { label: 'React', variant: 'default' },
       { label: 'SSE', variant: 'default' },
     ],
-    highlights: [
-      '14 个分析工具，Agent 自动编排调用',
-      'SSE 流式对话，工具调用过程实时可见',
-      'matplotlib 图表引擎，中文支持',
-    ],
+    engineeringValue: '展示了 Agent 系统设计 + 前后端集成 + 流式交互的完整工程能力',
     architectureType: 'agent',
   },
   {
     slug: 'rag-notebook',
     name: 'RAG Notebook',
-    tagline: '基于 RAG 的智能笔记助手。上传文档后进行语义检索和智能问答，支持对话历史管理。',
+    tagline: '基于 RAG 的智能笔记助手，上传文档后进行语义检索与智能问答。',
+    goal: '解决大量文档中的语义搜索问题——让"意思相近但用词不同"的内容也能被精准检索到。',
+    capabilities: [
+      '完整 RAG Pipeline — 文档分块 → BGE 向量嵌入 → ChromaDB 存储 → LLM 生成回答',
+      '混合检索策略 — BM25 关键词检索 + 语义向量检索，兼顾精确匹配与语义召回',
+      '对话管理系统 — 多轮对话持久化、首次提问自动生成标题',
+    ],
     techTags: [
       { label: 'RAG', variant: 'rag' },
       { label: 'LangChain', variant: 'default' },
@@ -31,11 +39,7 @@ export const projectCards: ProjectCardData[] = [
       { label: 'FastAPI', variant: 'default' },
       { label: 'Embedding', variant: 'default' },
     ],
-    highlights: [
-      '文档分块 → 向量嵌入 → 语义检索 → LLM 生成',
-      'BM25 + 语义混合检索',
-      '对话持久化，自动生成标题',
-    ],
+    engineeringValue: '展示了 RAG 系统设计 + 混合检索策略 + 向量数据库 + 对话管理的工程实践',
     architectureType: 'rag',
   },
 ]

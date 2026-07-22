@@ -39,13 +39,14 @@ const iconMap: Record<string, () => ReactElement> = {
 export default function ContactSection() {
   return (
     <section id="contact">
-      <SectionHeading title="联系" />
+      <div className="text-center">
+        <SectionHeading title="联系" />
 
-      <p className="mt-4 text-[15px] text-text-secondary">
-        了解更多项目细节，或者单纯聊聊技术和方向？
-      </p>
+        <p className="mt-4 text-[15px] text-text-secondary">
+          了解更多项目细节，或者单纯聊聊技术和方向？
+        </p>
 
-      <div className="mt-8 flex gap-10">
+        <div className="mt-8 flex justify-center gap-10">
         {contactLinks.map((link) => {
           const Icon = iconMap[link.icon]
           return (
@@ -54,13 +55,14 @@ export default function ContactSection() {
               href={link.url}
               target={link.icon !== 'mail' ? '_blank' : undefined}
               rel={link.icon !== 'mail' ? 'noopener noreferrer' : undefined}
-              className="flex items-center gap-2 text-[14px] font-medium text-accent hover:text-text-primary transition-colors"
+              className="flex items-center gap-2 text-[14px] font-medium text-accent hover:text-accent-subtle transition-colors"
             >
               {Icon && <Icon />}
               {link.label}
             </a>
           )
         })}
+        </div>
       </div>
     </section>
   )

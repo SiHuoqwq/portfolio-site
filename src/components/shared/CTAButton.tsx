@@ -5,10 +5,10 @@ interface Props {
   variant?: 'primary' | 'secondary'
 }
 
-const base = 'inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-medium transition-colors duration-200'
+const base = 'inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-medium transition-all duration-200 cursor-pointer'
 
 const variants = {
-  primary: 'bg-accent text-white hover:bg-accent-subtle',
+  primary: 'bg-accent text-white hover:bg-accent-subtle shadow-sm hover:shadow-md',
   secondary: 'border border-accent text-accent hover:bg-accent hover:text-white',
 }
 

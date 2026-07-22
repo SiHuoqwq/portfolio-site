@@ -9,7 +9,7 @@ interface Props {
 function Node({ label, sub, size }: { label: string; sub?: string; size?: Size }) {
   const isXs = size === 'xs'
   return (
-    <div className={`flex flex-col items-center rounded-lg bg-bg-primary border border-bg-border text-text-primary font-medium whitespace-nowrap ${
+    <div className={`flex flex-col items-center rounded-lg bg-white border border-gray-200 shadow-sm text-text-primary font-medium whitespace-nowrap ${
       isXs ? 'px-2 py-1 text-[11px]' : 'px-4 py-3 text-[13px]'
     }`}>
       {label}
@@ -33,7 +33,7 @@ export default function ArchitectureDiagram({ type, size = 'md' }: Props) {
   const s = size
 
   return (
-    <div className={`${pad} rounded-xl bg-bg-surface border border-bg-border`}>
+    <div className={`${pad} rounded-xl bg-gray-50 border border-gray-200`}>
       {type === 'agent' && (
         <div className={`flex flex-col items-center ${gap}`}>
           <Node label="User Input" sub="自然语言" size={s} />
